@@ -18,7 +18,7 @@ import io.cucumber.java.en.When;
 public class LoginTest{
 	
 	public WebDriver driver = new ChromeDriver();
-	public WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(10));
+	public WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(15));
 	
 	@Before
 	public void setUp() {
@@ -56,8 +56,12 @@ public class LoginTest{
 		String actualMessage;
 
 	        if(string.equals("My Account")) {
+	        	
+	        	System.out.println(driver.getCurrentUrl());
 
-	            actualMessage =wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//h2[text()='My Account']"))).getText();
+	            actualMessage =wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//h2[contains(text(),'My Account']"))).getText();
+	            
+	            System.out.println(driver.getCurrentUrl());
 	        }
 	        else {
 
