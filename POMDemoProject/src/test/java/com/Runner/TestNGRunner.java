@@ -11,6 +11,8 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
 		features = "src/test/resources/features/Login.feature",
 		glue = "com.Definitions",
+//		plugin = {"usage"},
+		
 //		plugin = {
 //				"pretty",
 //				"html:target/cucumber-reports.html",
@@ -18,7 +20,7 @@ import io.cucumber.testng.CucumberOptions;
 //				"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"
 //		},
 		
-//		monochrome=true)
+//		monochrome=true) // simplify the output 
 		
 		plugin = {"pretty","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"})
 

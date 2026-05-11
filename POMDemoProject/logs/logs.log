@@ -26,3 +26,39 @@
 [INFO ] 2026-05-10 23:19:32.994 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
 [INFO ] 2026-05-10 23:19:42.753 [TestNG-PoolService-2] Hooks - Scenario passed : Login with invalid credentials
 [INFO ] 2026-05-10 23:19:43.303 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
+[INFO ] 2026-05-11 09:05:09.208 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 09:05:09.208 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 09:05:53.338 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 09:05:53.338 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[ERROR] 2026-05-11 09:06:06.061 [TestNG-PoolService-1] Hooks - Scenario failed: Login with valid credentials
+[ERROR] 2026-05-11 09:06:06.162 [TestNG-PoolService-2] Hooks - Scenario failed: Login with invalid credentials
+[INFO ] 2026-05-11 09:06:22.440 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 09:06:22.440 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 10:28:44.283 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 10:28:44.283 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[ERROR] 2026-05-11 10:28:55.739 [TestNG-PoolService-2] Hooks - Scenario failed: Login with invalid credentials
+[ERROR] 2026-05-11 10:28:55.739 [TestNG-PoolService-1] Hooks - Scenario failed: Login with valid credentials
+[INFO ] 2026-05-11 10:29:18.153 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 10:29:18.152 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[ERROR] 2026-05-11 10:29:29.301 [TestNG-PoolService-2] Hooks - Scenario failed: Login with invalid credentials
+[INFO ] 2026-05-11 10:29:35.142 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
+[INFO ] 2026-05-11 16:06:45.089 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 16:06:45.089 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 16:06:58.293 [TestNG-PoolService-2] Hooks - Scenario passed : Login with invalid credentials
+[INFO ] 2026-05-11 16:07:01.208 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
+[INFO ] 2026-05-11 16:08:39.122 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 16:08:39.122 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 16:08:54.099 [TestNG-PoolService-2] Hooks - Scenario passed : Login with invalid credentials
+[INFO ] 2026-05-11 16:08:56.285 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
+[INFO ] 2026-05-11 16:13:04.847 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 16:13:04.849 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 16:13:13.756 [TestNG-PoolService-2] Hooks - Scenario passed : Login with invalid credentials
+[INFO ] 2026-05-11 16:13:14.216 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
+[INFO ] 2026-05-11 16:14:04.045 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 16:14:04.046 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 16:14:15.739 [TestNG-PoolService-2] Hooks - Scenario passed : Login with invalid credentials
+[INFO ] 2026-05-11 16:14:16.053 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
+[INFO ] 2026-05-11 16:16:29.413 [TestNG-PoolService-2] Hooks - Scenario started: Login with invalid credentials
+[INFO ] 2026-05-11 16:16:29.413 [TestNG-PoolService-1] Hooks - Scenario started: Login with valid credentials
+[INFO ] 2026-05-11 16:16:40.184 [TestNG-PoolService-2] Hooks - Scenario passed : Login with invalid credentials
+[INFO ] 2026-05-11 16:16:41.241 [TestNG-PoolService-1] Hooks - Scenario passed : Login with valid credentials
